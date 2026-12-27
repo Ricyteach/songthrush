@@ -1,0 +1,7 @@
+lab/
+node_modules/
+*.wav
+*.so
+__pycache__/
+dist/model.bin
+dist/fine.bin

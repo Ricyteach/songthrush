@@ -1,0 +1,11 @@
+{
+  "name": "songthrush",
+  "version": "0.2.0",
+  "description": "Fast, natural text-to-speech that runs entirely in the browser: WebAssembly, no server, works offline, tuned for low-power computers.",
+  "keywords": ["text-to-speech", "tts", "speech-synthesis", "webassembly", "wasm", "browser", "offline", "kokoro", "on-device", "accessibility"],
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "license": "Apache-2.0",
+  "repository": { "type": "git", "url": "git+https://github.com/Ricyteach/songthrush.git" }
+}
