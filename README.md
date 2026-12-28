@@ -10,6 +10,8 @@
 - **No special headers.** It does not need `SharedArrayBuffer`, cross-origin isolation, WebGPU or a build step.
 - **Permissive license.** Apache-2.0, with no GPL parts. It does its own text-to-phoneme conversion and does not use eSpeak NG.
 
+**Try it:** [live demo](https://songthrush.teachey.org/demo/) (downloads about 58 MB on the first visit)
+
 ## When it is useful
 - Reading text aloud on a website, in a study tool, or for people who have difficulty reading
 - Games and interactive stories with many characters
